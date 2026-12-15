@@ -104,9 +104,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
     <a class="btn pri dl" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>Download for Windows</a>
     <a class="btn ghost" href="#tour">Take a look</a>
   </div>
-  <div class="meta">Free · Windows 10/11 (64-bit) · v<span class="ver">1.0.0</span> · about 120 MB · Requires Claude Code</div>
-  <div class="shot reveal"><img src="../img/home.jpg" alt="CutMate home screen"></div>
-  <div class="meta">The app interface is currently in Korean. Screenshots show the real app.</div>
+  <div class="meta">Free · Windows 10/11 (64-bit) · v<span class="ver">1.1.0</span> · about 120 MB · Requires Claude Code</div>
+  <div class="shot reveal"><img src="../img/en/home.jpg" alt="CutMate home screen"></div>
+  <div class="meta">Real app screens with sample content.</div>
 </div></header>
 
 <section id="features"><div class="wrap">
@@ -127,7 +127,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
   <div class="tabs reveal">
     <button class="tab on" data-i="0">First launch</button><button class="tab" data-i="1">Queue</button><button class="tab" data-i="2">Autopilot</button><button class="tab" data-i="3">Making a game</button>
   </div>
-  <figure class="reveal"><div class="shot"><img id="g-img" src="../img/start.jpg" alt=""></div><figcaption id="g-cap"></figcaption></figure>
+  <figure class="reveal"><div class="shot"><img id="g-img" src="../img/en/start.jpg" alt=""></div><figcaption id="g-cap"></figcaption></figure>
 </div></section>
 
 <section id="start"><div class="wrap">
@@ -136,7 +136,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
   <div class="steps">
     <div class="step reveal"><b>1</b><h3>Install Claude Code and sign in</h3><p>Install it from PowerShell, then run <b style="display:inline;border:0;width:auto;height:auto;margin:0">claude</b> once to sign in. A paid Claude plan is required.</p><code>irm https://claude.ai/install.ps1 | iex</code></div>
     <div class="step reveal"><b>2</b><h3>Install CutMate</h3><p>Run the installer. If “Windows protected your PC” appears, click <b style="display:inline;border:0;width:auto;height:auto;margin:0">More info → Run anyway</b>.</p></div>
-    <div class="step reveal"><b>3</b><h3>Create your first channel</h3><p>Choose a topic, audience and voice, then click “영상 주제 추천” (suggest video topics). Claude takes it from there.</p></div>
+    <div class="step reveal"><b>3</b><h3>Create your first channel</h3><p>Choose a topic, audience and voice, then click “Suggest video topics”. Claude takes it from there.</p></div>
   </div>
 </div></section>
 
@@ -145,9 +145,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
   <div class="faq">
     <details><summary>Does it cost anything?</summary><p>CutMate is free. Making things uses your own Claude account's usage. The app shows the time and usage for each result.</p></details>
     <details><summary>Why do I see a warning when installing?</summary><p>The app isn't code-signed yet, so Windows SmartScreen shows an “Unknown publisher” warning. Click “More info → Run anyway” to install.</p></details>
-    <details><summary>Where is my data stored?</summary><p>Channels, chats and results are saved on your PC. What you type and the files Claude works with are processed by Claude. Results go to Documents\컷메이트 by default, and you can change the folder for each channel.</p></details>
+    <details><summary>Where is my data stored?</summary><p>Channels, chats and results are saved on your PC. What you type and the files Claude works with are processed by Claude. Results go to Documents\CutMate by default, and you can change the folder for each channel.</p></details>
     <details><summary>Can it make things other than videos?</summary><p>Yes. In a category's settings, choose games, web apps or free-form. Games and web apps run right inside the app.</p></details>
-    <details><summary>Is the app available in English?</summary><p>Not yet. The menus are in Korean for now, and CutMate is set up for Korean content by default. English voices are included.</p></details>
+    <details><summary>Is the app available in English?</summary><p>Yes. On a PC that isn’t set to Korean, CutMate starts in English. You can switch between English and Korean in Settings › Language. The language you choose is also used for new videos, games and web apps.</p></details>
     <details><summary>Does autopilot run after I close the window?</summary><p>Yes, if you turn on the background option in Settings. CutMate then stays in the system tray and keeps going. If the app was closed at the scheduled time, it makes that day's item the next time you open it that day.</p></details>
   </div>
 </div></section>
@@ -164,10 +164,10 @@ const DOWNLOAD_URL = 'https://github.com/codesai-youtube/cutmate/releases/latest
 document.querySelectorAll('.dl').forEach(a => { a.href = DOWNLOAD_URL; });
 
 const G = [
-  ['../img/start.jpg', 'The first screen shows you where to begin.'],
-  ['../img/queue.jpg', 'Line up several and they run one at a time, with live progress.'],
-  ['../img/auto.jpg', 'Choose the days, time and how many to make.'],
-  ['../img/game.jpg', 'Set a category to games and go from idea to play.'],
+  ['../img/en/start.jpg', 'The first screen shows you where to begin.'],
+  ['../img/en/queue.jpg', 'Line up several and they run one at a time, with live progress.'],
+  ['../img/en/auto.jpg', 'Choose the days, time and how many to make.'],
+  ['../img/en/game.jpg', 'Set a category to games and go from idea to play.'],
 ];
 const img = document.getElementById('g-img'), cap = document.getElementById('g-cap');
 function show(i) { img.src = G[i][0]; cap.textContent = G[i][1]; document.querySelectorAll('.tab').forEach((t, j) => t.classList.toggle('on', i === j)); }
